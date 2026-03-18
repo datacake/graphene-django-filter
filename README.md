@@ -20,8 +20,10 @@ poetry add graphene-django-filter
 ```
 
 # Requirements
-* Python (3.7, 3.8, 3.9, 3.10)
-* Graphene-Django (2.15)
+* Python (3.10+)
+* Django (4.2+)
+* Graphene-Django (3.0+)
+* psycopg (3.1.8+)
 
 # Features
 
